@@ -1,4 +1,4 @@
-# SAMYAK: Making Chart Images Machine-Readable for Accessibility
+ Making Chart Images Machine-Readable for Accessibility
 
 **Project Code:** AIML-72 | **Institution:** KL University (KLEF), Dept. of CSE-2  
 **A Confidence-Gated Chart Data Extraction Pipeline for Screen-Reader Users**
